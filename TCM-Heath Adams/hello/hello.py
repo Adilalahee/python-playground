@@ -119,6 +119,7 @@ while password!="Adil":
     print("Access Granted")
 '''
 #building calculator
+'''
 x=float(input("Give me a number: "))
 o=input("Give me an operator: ")
 y=float(input("Give me a number: "))
@@ -135,3 +136,34 @@ elif o=="%":
     print(x%y)
 else:
     print("Unknown operator")
+'''
+
+#List
+series=["Kota Factory","Special Ops","Family Man","Interstellar","Mission Impossible"]
+'''
+print (series[0])
+print(series[1:3])
+print(series[1:4])
+print(series[:3])
+print(series[-1])
+
+print(len(series))
+series.append("Hustle")
+print(series)
+series.insert(3,"Jaws")
+print(series)
+series.pop()
+print(series)
+series.pop(0)
+print(series)
+
+movies=["Captain America","Gray Hopes","Marvel Studios"]
+Netflix=series+movies
+print(Netflix)
+
+grade=[["Adil",26],["Asip",28],["Akil",25]]
+adil_grade=grade[0][1]
+print(adil_grade)
+'''
+
+#tuple
